@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T06:25:13.991Z",
+  "lastUpdated": "2026-11-29T05:44:43.902Z",
   "articles": [
-    {
-      "title": "Meet AI 2027 Conference (Dec 1)",
-      "image": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
-      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
-      "category": "Tools",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"
-    },
     {
       "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
       "image": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
@@ -20,40 +11,49 @@
       "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"
     },
     {
-      "title": " 6 Christmas gifts for designers, all discounted for Black Friday ",
-      "image": "https://cdn.mos.cms.futurecdn.net/ziBxrjKFvKjkjcRvtnXepc-1920-80.jpg",
-      "summary": "Treat the creative in your life with these Black Friday deals, all under $200/£200.",
-      "category": "Design",
+      "title": "Meet AI 2027 Conference (Dec 1)",
+      "image": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
+      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
+      "category": "Tools",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/6-christmas-gifts-for-designers-all-discounted-for-black-friday"
+      "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"
     },
     {
-      "title": " The best Black Friday deals for the writer in your life ",
-      "image": "https://cdn.mos.cms.futurecdn.net/DjfyHhxbaF8K4H4n6Hu6iG-1920-80.jpg",
-      "summary": "Even the most serious and literary author will find something to enjoy here.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/the-best-black-friday-deals-for-the-writer-in-your-life"
-    },
-    {
-      "title": "How I use AI as a solo designer",
+      "title": "What working with AI is doing to us",
       "image": "https://placehold.co/600x400",
-      "summary": "How I use AI as a solo designer",
+      "summary": "What working with AI is doing to us",
       "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4"
     },
     {
-      "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
-      "image": "https://placehold.co/600x400",
-      "summary": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
-      "category": "Design",
+      "title": " LIVE: iPad Black Friday deals still going strong! Including $100 off brand new model ",
+      "image": "https://cdn.mos.cms.futurecdn.net/guAXeHaJLWMK75bijRGVYm-1920-80.jpg",
+      "summary": "Find Black Friday or early Cyber Monday deals on iPad, iPad Air, iPad Pro or iPad mini, and Apple Pencil, AirPods Pro, cases and more.",
+      "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/deals/live/live-ipad-black-friday-deals-still-going-strong-including-usd100-off-brand-new-model"
+    },
+    {
+      "title": " The Cyber Monday deals I'd buy for my dad (if he ever let me upgrade his tech) ",
+      "image": "https://cdn.mos.cms.futurecdn.net/NkNjb4gyanSE7BfE6HHSKg-1920-80.jpg",
+      "summary": "I'd love to upgrade his ageing gadgets, so I've found some Cyber Monday bargains that would make everyday life a little better.",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/the-black-friday-deals-id-buy-for-my-dad-if-he-ever-let-me-upgrade-his-tech"
+    },
+    {
+      "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "image": "https://placehold.co/600x400",
+      "summary": "My story of building human-led process in design.\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4"
     }
   ]
 }
