@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-11-29T05:44:43.902Z",
+  "lastUpdated": "2026-11-30T06:20:55.708Z",
   "articles": [
+    {
+      "title": " Cricut’s new Sticker machine is £50 off for a limited time ",
+      "image": "https://cdn.mos.cms.futurecdn.net/B5ebBLuMfubtH7uWmXDaJA-1920-80.jpg",
+      "summary": "Makers: you won’t want to miss out on this one",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/cricuts-new-sticker-machine-is-gbp50-off-for-a-limited-time"
+    },
+    {
+      "title": "What working with AI is doing to us",
+      "image": "https://placehold.co/600x400",
+      "summary": "What working with AI is doing to us",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " If you’re looking for a 3D printer bargain this Cyber Monday, then we may have hit the jackpot ",
+      "image": "https://cdn.mos.cms.futurecdn.net/5xEMiDAwa3xmi94pCBChbM-1920-80.jpg",
+      "summary": "The best US price we’ve ever seen on the Snapmaker U1 has just been beaten",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/if-youre-looking-for-a-3d-printer-bargain-this-cyber-monday-then-we-may-have-hit-the-jackpot"
+    },
     {
       "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
       "image": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
@@ -18,33 +45,6 @@
       "style": "Unknown",
       "mood": "Neutral",
       "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"
-    },
-    {
-      "title": "What working with AI is doing to us",
-      "image": "https://placehold.co/600x400",
-      "summary": "What working with AI is doing to us",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " LIVE: iPad Black Friday deals still going strong! Including $100 off brand new model ",
-      "image": "https://cdn.mos.cms.futurecdn.net/guAXeHaJLWMK75bijRGVYm-1920-80.jpg",
-      "summary": "Find Black Friday or early Cyber Monday deals on iPad, iPad Air, iPad Pro or iPad mini, and Apple Pencil, AirPods Pro, cases and more.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/live/live-ipad-black-friday-deals-still-going-strong-including-usd100-off-brand-new-model"
-    },
-    {
-      "title": " The Cyber Monday deals I'd buy for my dad (if he ever let me upgrade his tech) ",
-      "image": "https://cdn.mos.cms.futurecdn.net/NkNjb4gyanSE7BfE6HHSKg-1920-80.jpg",
-      "summary": "I'd love to upgrade his ageing gadgets, so I've found some Cyber Monday bargains that would make everyday life a little better.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/the-black-friday-deals-id-buy-for-my-dad-if-he-ever-let-me-upgrade-his-tech"
     },
     {
       "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
