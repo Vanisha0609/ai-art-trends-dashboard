@@ -1,41 +1,32 @@
 {
-  "lastUpdated": "2026-12-03T23:53:06.463Z",
+  "lastUpdated": "2026-12-04T13:01:33.246Z",
   "articles": [
     {
-      "title": " Designer rates every Taylor Swift era by its graphic design ",
-      "image": "https://cdn.mos.cms.futurecdn.net/DvuseTk4BrMmbiKsyjQAAA-1920-80.jpg",
-      "summary": "Designer rates every Taylor Swift era by its graphic design",
-      "category": "Design",
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/inspiration/designer-rates-every-taylor-swift-era-by-its-graphic-design"
+      "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"
     },
     {
-      "title": " Up to $250 off 3D printers makes the Elegoo Christmas sale even better than Black Friday ",
-      "image": "https://cdn.mos.cms.futurecdn.net/QrvmyDER9FbxhWGSyDuE2R-1920-80.jpg",
-      "summary": "There are big discounts on FDM and resin printers for beginners and pro alike.",
-      "category": "3D Art",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/up-to-usd250-off-3d-printers-makes-the-elegoo-christmas-sale-even-better-than-black-friday"
-    },
-    {
-      "title": "Hope lies where autocracies fail",
+      "title": "The people who hold design systems together",
       "image": "https://placehold.co/600x400",
-      "summary": "Hope lies where autocracies fail",
+      "summary": "A discussion of the role of “glue people” in design systems\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " IShowSpeed’s Balun footwear logo design is raising eyebrows ",
+      "image": "https://cdn.mos.cms.futurecdn.net/2mkRXQUuufBmnNtAmbUuHN-1920-80.jpg",
+      "summary": "Move over Jumpman... and Luffy.",
       "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-      "image": "https://placehold.co/600x400",
-      "summary": "We trust AI now. We just want someone to blame when it’s wrong.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/news/ishowspeeds-balun-footwear-logo-design-is-raising-eyebrows"
     },
     {
       "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
@@ -47,13 +38,22 @@
       "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
     },
     {
-      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-      "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
-      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-      "category": "UI/UX",
+      "title": "Hope lies where autocracies fail",
+      "image": "https://placehold.co/600x400",
+      "summary": "Hope lies where autocracies fail",
+      "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"
+      "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " Here are 14 creative gifts under $25 that I want (that will ship before Christmas) ",
+      "image": "https://cdn.mos.cms.futurecdn.net/JYoeV3eu2jC9PyqzEQ8Duh-1920-80.jpg",
+      "summary": "From mug warmers to mini arcade consoles, there's something for everyone here.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/here-are-14-gifts-under-usd25-that-i-want-and-will-ship-before-christmas"
     }
   ]
 }
