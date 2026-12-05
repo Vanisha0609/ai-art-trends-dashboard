@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-04T13:01:33.246Z",
+  "lastUpdated": "2026-12-05T06:09:21.508Z",
   "articles": [
+    {
+      "title": " Guns of Eschaton review: Viktor Antonov's 'high-noon hell' is worth the pain ",
+      "image": "https://cdn.mos.cms.futurecdn.net/Y7kNBRivLQD52Kw4kdXcsN-1920-80.jpg",
+      "summary": "Dishonored's art director left us one last world, and it's a beautifully weird experiment.",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/reviews/guns-of-eschaton-review-viktor-antonovs-high-noon-hell-is-worth-the-pain"
+    },
     {
       "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
       "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
@@ -20,13 +29,22 @@
       "link": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4"
     },
     {
-      "title": " IShowSpeed’s Balun footwear logo design is raising eyebrows ",
-      "image": "https://cdn.mos.cms.futurecdn.net/2mkRXQUuufBmnNtAmbUuHN-1920-80.jpg",
-      "summary": "Move over Jumpman... and Luffy.",
-      "category": "AI Design",
+      "title": "To write better, break the rules",
+      "image": "https://placehold.co/600x400",
+      "summary": "What we thought of writing before no longer works and won’t get you hired. So what’s the point of following the rules?\nContinue reading on UX Collective »",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/ishowspeeds-balun-footwear-logo-design-is-raising-eyebrows"
+      "link": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " Apple's first touchscreen MacBook Pro already has $300 off ",
+      "image": "https://cdn.mos.cms.futurecdn.net/fXTwvGaoeDYLMVsYurK77W-1920-80.jpg",
+      "summary": "Save up to 9% on the MacBook Pro PROLED XDR.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/apples-first-touchscreen-macbook-already-has-usd300-off"
     },
     {
       "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
@@ -36,24 +54,6 @@
       "style": "Unknown",
       "mood": "Neutral",
       "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
-    },
-    {
-      "title": "Hope lies where autocracies fail",
-      "image": "https://placehold.co/600x400",
-      "summary": "Hope lies where autocracies fail",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " Here are 14 creative gifts under $25 that I want (that will ship before Christmas) ",
-      "image": "https://cdn.mos.cms.futurecdn.net/JYoeV3eu2jC9PyqzEQ8Duh-1920-80.jpg",
-      "summary": "From mug warmers to mini arcade consoles, there's something for everyone here.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/here-are-14-gifts-under-usd25-that-i-want-and-will-ship-before-christmas"
     }
   ]
 }
