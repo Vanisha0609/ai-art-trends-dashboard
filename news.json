@@ -1,14 +1,41 @@
 {
-  "lastUpdated": "2026-12-08T09:55:08.129Z",
+  "lastUpdated": "2026-12-09T09:48:23.907Z",
   "articles": [
     {
-      "title": " Everyone’s laughing at the new name for AirFrance-KLM ",
-      "image": "https://cdn.mos.cms.futurecdn.net/2PnpWLskcDppjhD434WPoc-1920-80.jpg",
-      "summary": "Is the bold rebrand starting to unravel?",
+      "title": " From a cuddly Pikachu tree to soft winter blankets, the Pokémon Center holiday collection is too cute ",
+      "image": "https://cdn.mos.cms.futurecdn.net/QnHARLTpiLZqwRLKJnCubS-1920-80.jpg",
+      "summary": "I need it ALL.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/from-a-cuddly-pikachu-tree-to-soft-winter-blankets-the-pokemon-center-holiday-collection-is-too-cute"
+    },
+    {
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "image": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
       "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/nobody-noticed-the-new-airfrance-klm-logos-clever-hidden-meaning"
+      "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+    },
+    {
+      "title": " Quote of the Day by Frank Miller: \"The creator in charge of his creation...\" ",
+      "image": "https://cdn.mos.cms.futurecdn.net/y9dCQDNB4bpiLv8TkuGXNk-1920-80.jpg",
+      "summary": "The comic book artist Frank Miller dies at 69 – his art in his own words.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/quote-of-the-day-by-frank-miller-the-creator-in-charge-of-his-creation-its-better-for-me-and-its-better-for-you"
+    },
+    {
+      "title": "Why your design conversations with leadership need to be brilliant and short",
+      "image": "https://placehold.co/600x400",
+      "summary": "The most important communication skill for designers: when to stop talking\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4"
     },
     {
       "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
@@ -20,40 +47,13 @@
       "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"
     },
     {
-      "title": " Lilo & Scratch BTS reveal the workings of Disney's new animation technique ",
-      "image": "https://cdn.mos.cms.futurecdn.net/ZvngBkB6mDzWDdgGuhbwgS-1920-80.jpg",
-      "summary": "Early tests show the 3D rigs behind the 2D-like characters.",
-      "category": "3D Art",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique"
-    },
-    {
-      "title": "Designing disagreement, embracing AI, 2026 design awards",
+      "title": "Care as a feature",
       "image": "https://placehold.co/600x400",
-      "summary": "Designing disagreement, embracing AI, 2026 design awards",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "The human-centered approach designers bring to AI evals",
-      "image": "https://placehold.co/600x400",
-      "summary": "The human-centered approach designers bring to AI evals",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
-      "image": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
-      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+      "summary": "Care as a feature",
       "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
+      "link": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4"
     }
   ]
 }
