@@ -1,23 +1,32 @@
 {
-  "lastUpdated": "2026-12-11T13:47:35.011Z",
+  "lastUpdated": "2026-12-12T13:45:26.473Z",
   "articles": [
     {
-      "title": " I engraved wood, metal, and stone with the Creality Falcon T1C – it’s one of the most accurate engravers I’ve used ",
-      "image": "https://cdn.mos.cms.futurecdn.net/tZp3XTHayFoiN7ApFYQwri-1920-80.jpg",
-      "summary": "It’s a beautiful compact and lightweight engraver for hobbyist crafters.",
-      "category": "Design",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "image": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/reviews/i-engraved-wood-metal-and-stone-with-the-creality-falcon-t1c-its-one-of-the-most-accurate-engravers-ive-used"
+      "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
     },
     {
-      "title": "I’ve seen this movie before: what past technology waves tell us about AI",
-      "image": "https://placehold.co/600x400",
-      "summary": "I’ve seen this movie before: what past technology waves tell us about AI",
+      "title": " I fear for the future of Adobe and Canva, and here's why ",
+      "image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg",
+      "summary": "Adobe and Canva keep plugging their tools into ChatGPT, Claude and Copilot. But will we eventually just not need them?",
+      "category": "Tools",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why"
+    },
+    {
+      "title": " 2027 might be the year most of us need to change careers (and I'm not exaggerating) ",
+      "image": "https://cdn.mos.cms.futurecdn.net/XEaYgwQExu2himgMi4Diz5-1920-80.jpg",
+      "summary": "AI is now moving fast enough to make that a real possibility.",
       "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating"
     },
     {
       "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
@@ -29,6 +38,15 @@
       "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
     },
     {
+      "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+      "image": "https://placehold.co/600x400",
+      "summary": "Lessons from aviation on how to fail in the best way.\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4"
+    },
+    {
       "title": "Everybody is a sh*t designer: why design is being overlooked",
       "image": "https://placehold.co/600x400",
       "summary": "Everybody is a sh*t designer: why design is being overlooked",
@@ -36,24 +54,6 @@
       "style": "Unknown",
       "mood": "Neutral",
       "link": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "image": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
-      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
-    },
-    {
-      "title": " 007 First Light isn't done with Bond yet, and IO Interactive has big plans for 2027 ",
-      "image": "https://cdn.mos.cms.futurecdn.net/xXChUXWKag88P9LbdkofcU-1920-80.png",
-      "summary": "We talk Glacier engine, Doja Cat's arrival, the future of 007 First Light and why Patrick Gibson thinks Robert Pattinson is a great choice for Bond.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/007-first-light-isnt-done-with-bond-yet-and-io-interactive-has-big-plans-for-2027"
     }
   ]
 }
