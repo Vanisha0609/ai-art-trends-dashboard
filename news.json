@@ -1,33 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T13:45:26.473Z",
+  "lastUpdated": "2026-12-13T11:48:05.803Z",
   "articles": [
-    {
-      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-      "image": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
-      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
-    },
-    {
-      "title": " I fear for the future of Adobe and Canva, and here's why ",
-      "image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg",
-      "summary": "Adobe and Canva keep plugging their tools into ChatGPT, Claude and Copilot. But will we eventually just not need them?",
-      "category": "Tools",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why"
-    },
-    {
-      "title": " 2027 might be the year most of us need to change careers (and I'm not exaggerating) ",
-      "image": "https://cdn.mos.cms.futurecdn.net/XEaYgwQExu2himgMi4Diz5-1920-80.jpg",
-      "summary": "AI is now moving fast enough to make that a real possibility.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating"
-    },
     {
       "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
       "image": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
@@ -38,22 +11,49 @@
       "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
     },
     {
-      "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+      "title": "How to lose a streak of loyal users",
       "image": "https://placehold.co/600x400",
-      "summary": "Lessons from aviation on how to fail in the best way.\nContinue reading on UX Collective »",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "Everybody is a sh*t designer: why design is being overlooked",
-      "image": "https://placehold.co/600x400",
-      "summary": "Everybody is a sh*t designer: why design is being overlooked",
+      "summary": "How to lose a streak of loyal users",
       "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": "Every blocker is a tool you haven’t built yet",
+      "image": "https://placehold.co/600x400",
+      "summary": "Every blocker is a tool you haven’t built yet",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " This monster design blends inspiration from Aliens, Bloodborne and a real-life creature ",
+      "image": "https://cdn.mos.cms.futurecdn.net/a5zdZSV2VLaR7anu7ALVh5-1920-80.jpg",
+      "summary": "Discover the character and environment design of Hayley A. Peterson.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/features/this-monster-design-blends-inspirations-from-aliens-bloodborne-and-a-real-life-creature"
+    },
+    {
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "image": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
+    },
+    {
+      "title": " What if parents spoke like AI? This unsettling campaign shows us ",
+      "image": "https://cdn.mos.cms.futurecdn.net/jESy9RG7y6zTHgDjrn35Kg-1920-80.jpg",
+      "summary": "The stark ads expose the dark side of AI chatbots.",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us"
     }
   ]
 }
