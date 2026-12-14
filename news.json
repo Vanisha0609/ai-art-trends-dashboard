@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T11:48:05.803Z",
+  "lastUpdated": "2026-12-14T12:34:22.855Z",
   "articles": [
     {
       "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
@@ -11,31 +11,13 @@
       "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
     },
     {
-      "title": "How to lose a streak of loyal users",
+      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
       "image": "https://placehold.co/600x400",
-      "summary": "How to lose a streak of loyal users",
-      "category": "Design",
+      "summary": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+      "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "Every blocker is a tool you haven’t built yet",
-      "image": "https://placehold.co/600x400",
-      "summary": "Every blocker is a tool you haven’t built yet",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " This monster design blends inspiration from Aliens, Bloodborne and a real-life creature ",
-      "image": "https://cdn.mos.cms.futurecdn.net/a5zdZSV2VLaR7anu7ALVh5-1920-80.jpg",
-      "summary": "Discover the character and environment design of Hayley A. Peterson.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/features/this-monster-design-blends-inspirations-from-aliens-bloodborne-and-a-real-life-creature"
+      "link": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4"
     },
     {
       "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
@@ -47,13 +29,31 @@
       "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
     },
     {
-      "title": " What if parents spoke like AI? This unsettling campaign shows us ",
-      "image": "https://cdn.mos.cms.futurecdn.net/jESy9RG7y6zTHgDjrn35Kg-1920-80.jpg",
-      "summary": "The stark ads expose the dark side of AI chatbots.",
+      "title": " Brad Bird thinks big-budget animation has become too samey, and Ray Gunn is his answer ",
+      "image": "https://cdn.mos.cms.futurecdn.net/9YdeNZ9KjrbQKJqfuXnu4V-1920-80.jpg",
+      "summary": "The Incredibles director talks film noir, Streamline Deco and why animation needs to take more creative risks.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer"
+    },
+    {
+      "title": "How to lose a streak of loyal users",
+      "image": "https://placehold.co/600x400",
+      "summary": "How to lose a streak of loyal users",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " Quote of the day by Tim Minchin: \"Art is not just content... AI can suck my b*lls\" ",
+      "image": "https://cdn.mos.cms.futurecdn.net/ez8cHiYarBTJUBGaK8PvPb-1920-80.jpg",
+      "summary": "The musician and comedian made impassioned comments at this year's ARIA Awards.",
       "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us"
+      "link": "https://www.creativebloq.com/news/quote-of-the-day-by-tim-minchin-art-is-not-just-content-ai-can-suck-my-b-lls"
     }
   ]
 }
