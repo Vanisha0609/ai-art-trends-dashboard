@@ -1,23 +1,41 @@
 {
-  "lastUpdated": "2026-12-14T12:34:22.855Z",
+  "lastUpdated": "2026-12-15T18:26:43.327Z",
   "articles": [
     {
-      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-      "image": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
-      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+    },
+    {
+      "title": " 15 unusual creative Christmas gift ideas you might not have considered ",
+      "image": "https://cdn.mos.cms.futurecdn.net/WRjgVQ2CX9LtNbZ3J5n8se-1920-80.jpg",
+      "summary": "From a retro dock to a robot camera, these can still arrive in time for Christmas.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/12-unusual-creative-christmas-gift-ideas-you-might-not-have-considered"
+    },
+    {
+      "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+      "image": "https://placehold.co/600x400",
+      "summary": "I went to Tokyo’s international design conference. Almost every talk came back to AI.\nContinue reading on UX Collective »",
       "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
+      "link": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4"
     },
     {
-      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
-      "image": "https://placehold.co/600x400",
-      "summary": "A forklift to pick a daisy, form follows prompt, breaking the rules",
-      "category": "AI Design",
+      "title": " Want some Doomsday stocking fillers? I’ve found some epic merch ",
+      "image": "https://cdn.mos.cms.futurecdn.net/bijMwChF7WxXMDkBHk5uEX-1920-80.jpg",
+      "summary": "These Marvel must-haves all arrive before Christmas.",
+      "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/deals/want-some-doomsday-stocking-fillers-ive-found-some-epic-merch"
     },
     {
       "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
@@ -29,31 +47,13 @@
       "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
     },
     {
-      "title": " Brad Bird thinks big-budget animation has become too samey, and Ray Gunn is his answer ",
-      "image": "https://cdn.mos.cms.futurecdn.net/9YdeNZ9KjrbQKJqfuXnu4V-1920-80.jpg",
-      "summary": "The Incredibles director talks film noir, Streamline Deco and why animation needs to take more creative risks.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer"
-    },
-    {
-      "title": "How to lose a streak of loyal users",
+      "title": "Behind the curtain: the importance of transparency in gamification and AI",
       "image": "https://placehold.co/600x400",
-      "summary": "How to lose a streak of loyal users",
-      "category": "Design",
+      "summary": "If people can’t understand how your system works, they can’t trust it, and they can’t really choose it.\nContinue reading on UX Collective »",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " Quote of the day by Tim Minchin: \"Art is not just content... AI can suck my b*lls\" ",
-      "image": "https://cdn.mos.cms.futurecdn.net/ez8cHiYarBTJUBGaK8PvPb-1920-80.jpg",
-      "summary": "The musician and comedian made impassioned comments at this year's ARIA Awards.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/quote-of-the-day-by-tim-minchin-art-is-not-just-content-ai-can-suck-my-b-lls"
+      "link": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4"
     }
   ]
 }
