@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-16T11:03:31.847Z",
+  "lastUpdated": "2026-12-17T04:44:32.353Z",
   "articles": [
+    {
+      "title": " Why Ubisoft put one game engine inside another to make Rayman Legends Retold ",
+      "image": "https://cdn.mos.cms.futurecdn.net/Etf5B47PUVmvJHNem5tpw6-1920-80.jpg",
+      "summary": "The developers reveal how they combined UbiArt Framework and Snowdrop to give the classic 2D platformer a 3D makeover.",
+      "category": "3D Art",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/why-ubisoft-put-one-game-engine-inside-another-to-make-rayman-legends-retold"
+    },
+    {
+      "title": "Keeping a conversation honest",
+      "image": "https://placehold.co/600x400",
+      "summary": "Keeping a conversation honest",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " 18 affordable gift ideas for designers that can still arrive for Christmas ",
+      "image": "https://cdn.mos.cms.futurecdn.net/WBKNjFkJN7BZuKdmP9MAR8-1920-80.jpg",
+      "summary": "Gifts for a designer don’t have to mean breaking the bank.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/18-affordable-gift-ideas-for-designers-that-can-still-arrive-for-christmas"
+    },
+    {
+      "title": "Debugging Mobile Applications On Real Devices",
+      "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+    },
     {
       "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
       "image": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -11,49 +47,13 @@
       "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
     },
     {
-      "title": "How a 40-year-old design solution can help a new AI problem",
+      "title": "AI made our prototypes look finished before anyone decided anything",
       "image": "https://placehold.co/600x400",
-      "summary": "Continue reading on UX Collective »",
+      "summary": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model.\nContinue reading on UX Collective »",
       "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " Bill Sienkiewicz's Hawaiian Islands Comic Art Festival is a tribute to lettering and geography ",
-      "image": "https://cdn.mos.cms.futurecdn.net/RUoG3SmT2dpjawMhRaBATe-1920-80.jpg",
-      "summary": "The meaning behind the design.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/bill-sienkiewiczs-hawaiian-islands-comic-art-festival-is-a-tribute-to-lettering-and-geography"
-    },
-    {
-      "title": "AI isn’t to blame. The people who own it are.",
-      "image": "https://placehold.co/600x400",
-      "summary": "AI isn’t to blame. The people who own it are.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " The Dune logo evolved from design disaster to genius ",
-      "image": "https://cdn.mos.cms.futurecdn.net/9pXQP4TmgPtb4PHyoQJhRj-1920-80.jpg",
-      "summary": "Did you spot the Dune 3 logo’s clever Easter egg?",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/the-dune-logo-evolved-from-design-disaster-to-genius"
-    },
-    {
-      "title": "Debugging Mobile Applications On Real Devices",
-      "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+      "link": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4"
     }
   ]
 }
