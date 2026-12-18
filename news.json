@@ -1,32 +1,23 @@
 {
-  "lastUpdated": "2026-12-17T04:44:32.353Z",
+  "lastUpdated": "2026-12-18T04:00:29.561Z",
   "articles": [
     {
-      "title": " Why Ubisoft put one game engine inside another to make Rayman Legends Retold ",
-      "image": "https://cdn.mos.cms.futurecdn.net/Etf5B47PUVmvJHNem5tpw6-1920-80.jpg",
-      "summary": "The developers reveal how they combined UbiArt Framework and Snowdrop to give the classic 2D platformer a 3D makeover.",
-      "category": "3D Art",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/why-ubisoft-put-one-game-engine-inside-another-to-make-rayman-legends-retold"
-    },
-    {
-      "title": "Keeping a conversation honest",
+      "title": "The safe AI choice means paying a premium to fall behind",
       "image": "https://placehold.co/600x400",
-      "summary": "Keeping a conversation honest",
-      "category": "Design",
+      "summary": "The safe AI choice means paying a premium to fall behind",
+      "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4"
     },
     {
-      "title": " 18 affordable gift ideas for designers that can still arrive for Christmas ",
-      "image": "https://cdn.mos.cms.futurecdn.net/WBKNjFkJN7BZuKdmP9MAR8-1920-80.jpg",
-      "summary": "Gifts for a designer don’t have to mean breaking the bank.",
+      "title": " 18 super affordable gifts for gaming fans that can still arrive for Christmas ",
+      "image": "https://cdn.mos.cms.futurecdn.net/ACsGRreEwQosK46fCyTywP-1920-80.jpg",
+      "summary": "From Mario and Sonic to Pac-Man and beyond.",
       "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/18-affordable-gift-ideas-for-designers-that-can-still-arrive-for-christmas"
+      "link": "https://www.creativebloq.com/news/18-super-affordable-gifts-for-gaming-fans-that-can-still-arrive-for-christmas"
     },
     {
       "title": "Debugging Mobile Applications On Real Devices",
@@ -38,22 +29,31 @@
       "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
     },
     {
-      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-      "image": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
-      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
-      "category": "UI/UX",
+      "title": " Designers should stop being snobby about Cricut, and start having fun! ",
+      "image": "https://cdn.mos.cms.futurecdn.net/CoecFwm4jquv48Nypw63TS-1920-80.jpg",
+      "summary": "The crafters’ favourite deserves a place in your studio too.",
+      "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
+      "link": "https://www.creativebloq.com/news/designers-should-stop-being-snobby-about-cricut-and-start-having-fun"
     },
     {
-      "title": "AI made our prototypes look finished before anyone decided anything",
-      "image": "https://placehold.co/600x400",
-      "summary": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model.\nContinue reading on UX Collective »",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
       "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4"
+      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+    },
+    {
+      "title": "The “jigglenomics” of GTA VI",
+      "image": "https://placehold.co/600x400",
+      "summary": "The unique competencies of Scotland in potted, digital form\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4"
     }
   ]
 }
