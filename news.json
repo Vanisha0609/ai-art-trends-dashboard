@@ -1,41 +1,32 @@
 {
-  "lastUpdated": "2026-12-18T04:00:29.561Z",
+  "lastUpdated": "2026-12-19T03:57:09.842Z",
   "articles": [
     {
-      "title": "The safe AI choice means paying a premium to fall behind",
+      "title": " The Tesla Cybercab is causing chaos already ",
+      "image": "https://cdn.mos.cms.futurecdn.net/Mwy4ssSgyd9UX4kA8JEZCg-1920-80.jpg",
+      "summary": "From cats to police escorts, the driverless car has had a rocky first week in Miami.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/the-tesla-cybercab-is-causing-chaos-already"
+    },
+    {
+      "title": "DOJ’s ADA Title II web accessibility rule explained",
       "image": "https://placehold.co/600x400",
-      "summary": "The safe AI choice means paying a premium to fall behind",
-      "category": "AI Design",
+      "summary": "Deadlines, exceptions, and… other exceptions\nContinue reading on UX Collective »",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"
     },
     {
-      "title": " 18 super affordable gifts for gaming fans that can still arrive for Christmas ",
-      "image": "https://cdn.mos.cms.futurecdn.net/ACsGRreEwQosK46fCyTywP-1920-80.jpg",
-      "summary": "From Mario and Sonic to Pac-Man and beyond.",
-      "category": "Design",
+      "title": "The “jigglenomics” of GTA VI",
+      "image": "https://placehold.co/600x400",
+      "summary": "The unique competencies of Scotland in potted, digital form\nContinue reading on UX Collective »",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/18-super-affordable-gifts-for-gaming-fans-that-can-still-arrive-for-christmas"
-    },
-    {
-      "title": "Debugging Mobile Applications On Real Devices",
-      "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
-    },
-    {
-      "title": " Designers should stop being snobby about Cricut, and start having fun! ",
-      "image": "https://cdn.mos.cms.futurecdn.net/CoecFwm4jquv48Nypw63TS-1920-80.jpg",
-      "summary": "The crafters’ favourite deserves a place in your studio too.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/designers-should-stop-being-snobby-about-cricut-and-start-having-fun"
+      "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4"
     },
     {
       "title": "The Accessibility Debt Of Vibe Coding",
@@ -47,13 +38,22 @@
       "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
     },
     {
-      "title": "The “jigglenomics” of GTA VI",
-      "image": "https://placehold.co/600x400",
-      "summary": "The unique competencies of Scotland in potted, digital form\nContinue reading on UX Collective »",
-      "category": "UI/UX",
+      "title": " Disconnect this Christmas with these inspirational analogue gift ideas ",
+      "image": "https://cdn.mos.cms.futurecdn.net/tKAfk2d74mwN42nxo8K85W-1920-80.jpg",
+      "summary": "From games to crafts, 15 creative gifts for a digital detox.",
+      "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas"
+    },
+    {
+      "title": "Debugging Mobile Applications On Real Devices",
+      "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
     }
   ]
 }
