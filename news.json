@@ -1,32 +1,14 @@
 {
-  "lastUpdated": "2026-12-19T03:57:09.842Z",
+  "lastUpdated": "2026-12-20T03:45:29.163Z",
   "articles": [
     {
-      "title": " The Tesla Cybercab is causing chaos already ",
-      "image": "https://cdn.mos.cms.futurecdn.net/Mwy4ssSgyd9UX4kA8JEZCg-1920-80.jpg",
-      "summary": "From cats to police escorts, the driverless car has had a rocky first week in Miami.",
+      "title": " I predicted 2026’s biggest graphic design trends. Here’s what I got wrong ",
+      "image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+      "summary": "One year ago, I told you where graphic design was heading. It’s time to mark my own homework.",
       "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/the-tesla-cybercab-is-causing-chaos-already"
-    },
-    {
-      "title": "DOJ’s ADA Title II web accessibility rule explained",
-      "image": "https://placehold.co/600x400",
-      "summary": "Deadlines, exceptions, and… other exceptions\nContinue reading on UX Collective »",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "The “jigglenomics” of GTA VI",
-      "image": "https://placehold.co/600x400",
-      "summary": "The unique competencies of Scotland in potted, digital form\nContinue reading on UX Collective »",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong"
     },
     {
       "title": "The Accessibility Debt Of Vibe Coding",
@@ -38,13 +20,22 @@
       "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
     },
     {
-      "title": " Disconnect this Christmas with these inspirational analogue gift ideas ",
-      "image": "https://cdn.mos.cms.futurecdn.net/tKAfk2d74mwN42nxo8K85W-1920-80.jpg",
-      "summary": "From games to crafts, 15 creative gifts for a digital detox.",
+      "title": " 15 retro gift ideas for a nostalgic Christmas ",
+      "image": "https://cdn.mos.cms.futurecdn.net/XBQduJ5yVQmtRi3kuyxisX-1920-80.jpg",
+      "summary": "Order soon to get delivery in time.",
       "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas"
+      "link": "https://www.creativebloq.com/deals/15-retro-gifts-that-will-guarantee-christmas-nostalgia"
+    },
+    {
+      "title": "The “jigglenomics” of GTA VI",
+      "image": "https://placehold.co/600x400",
+      "summary": "The unique competencies of Scotland in potted, digital form\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4"
     },
     {
       "title": "Debugging Mobile Applications On Real Devices",
@@ -54,6 +45,15 @@
       "style": "Unknown",
       "mood": "Neutral",
       "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+    },
+    {
+      "title": "DOJ’s ADA Title II web accessibility rule explained",
+      "image": "https://placehold.co/600x400",
+      "summary": "Deadlines, exceptions, and… other exceptions\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"
     }
   ]
 }
