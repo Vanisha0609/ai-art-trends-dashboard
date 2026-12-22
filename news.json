@@ -1,32 +1,41 @@
 {
-  "lastUpdated": "2026-12-21T04:04:24.769Z",
+  "lastUpdated": "2026-12-22T05:39:39.367Z",
   "articles": [
     {
-      "title": "The rules we cite but never read",
+      "title": "Ego, not AI, will be the downfall of the designer",
       "image": "https://placehold.co/600x400",
-      "summary": "Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.\nContinue reading on UX Collective »",
-      "category": "UI/UX",
+      "summary": "Ego, not AI, will be the downfall of the designer",
+      "category": "AI Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4"
     },
     {
-      "title": "DOJ’s ADA Title II web accessibility rule explained",
+      "title": "Why fashion designers sketch in fabric, not pixels",
       "image": "https://placehold.co/600x400",
-      "summary": "Deadlines, exceptions, and… other exceptions\nContinue reading on UX Collective »",
-      "category": "UI/UX",
+      "summary": "Why fashion designers sketch in fabric, not pixels",
+      "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4"
     },
     {
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-      "category": "UI/UX",
+      "title": " Adobe listened – NYT lifts Photoshop ban after addition of 'AI-off switch' ",
+      "image": "https://cdn.mos.cms.futurecdn.net/EBY3oC65PWNfEosrJ8XtjN-1920-80.jpg",
+      "summary": "The decision shows traditional artists and photographers are still important.",
+      "category": "Tools",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+      "link": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch"
+    },
+    {
+      "title": " Former Disney artist’s free animation app could be a game changer for beginners ",
+      "image": "https://cdn.mos.cms.futurecdn.net/QhU7xy8z4kU6je9X669Qt8-1920-80.jpg",
+      "summary": "Aaron Blaise’s PaperPop runs directly in your browser.",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners"
     },
     {
       "title": "Debugging Mobile Applications On Real Devices",
@@ -38,22 +47,13 @@
       "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
     },
     {
-      "title": " 2026 was a landmark year for video game art – here are 10 games that impressed ",
-      "image": "https://cdn.mos.cms.futurecdn.net/FiFkVavixv6FsUoa4iaKVg-1920-80.jpg",
-      "summary": "From GTA 6 to Control Resonant, and Guns of Eschaton, these are the games that made me stop playing and simply admire the view.",
-      "category": "Design",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed"
-    },
-    {
-      "title": " Cinema's hilarious remake of \"paywalled\" Avengers Doomsday scene goes viral ",
-      "image": "https://cdn.mos.cms.futurecdn.net/f7TCHYsWREXunTyNzB7MuL-1920-80.jpg",
-      "summary": "Who needs Disney's Infinity Vision?",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/cinema-goes-viral-for-hilarious-remake-of-paywalled-avengers-doomsday-scene"
+      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
     }
   ]
 }
