@@ -1,51 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T05:39:39.367Z",
+  "lastUpdated": "2026-12-23T04:52:57.652Z",
   "articles": [
-    {
-      "title": "Ego, not AI, will be the downfall of the designer",
-      "image": "https://placehold.co/600x400",
-      "summary": "Ego, not AI, will be the downfall of the designer",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": "Why fashion designers sketch in fabric, not pixels",
-      "image": "https://placehold.co/600x400",
-      "summary": "Why fashion designers sketch in fabric, not pixels",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4"
-    },
-    {
-      "title": " Adobe listened – NYT lifts Photoshop ban after addition of 'AI-off switch' ",
-      "image": "https://cdn.mos.cms.futurecdn.net/EBY3oC65PWNfEosrJ8XtjN-1920-80.jpg",
-      "summary": "The decision shows traditional artists and photographers are still important.",
-      "category": "Tools",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch"
-    },
-    {
-      "title": " Former Disney artist’s free animation app could be a game changer for beginners ",
-      "image": "https://cdn.mos.cms.futurecdn.net/QhU7xy8z4kU6je9X669Qt8-1920-80.jpg",
-      "summary": "Aaron Blaise’s PaperPop runs directly in your browser.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners"
-    },
-    {
-      "title": "Debugging Mobile Applications On Real Devices",
-      "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
-      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-      "category": "Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
-    },
     {
       "title": "The Accessibility Debt Of Vibe Coding",
       "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -54,6 +9,51 @@
       "style": "Unknown",
       "mood": "Neutral",
       "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+    },
+    {
+      "title": " 6 benefits of building a website with WordPress ",
+      "image": "https://cdn.mos.cms.futurecdn.net/u8CBDYcUTNKwTVDsZgaGcj-1920-80.jpg",
+      "summary": "From creative freedom to resources and cost, WordPress.org still has some clear advantages.",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/features/6-benefits-of-building-a-website-with-wordpress"
+    },
+    {
+      "title": "How to get an design approved that still holds two weeks later",
+      "image": "https://placehold.co/600x400",
+      "summary": "Continue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": " William and Kate's royal Christmas card ‘fail’ proves authentic can’t be faked ",
+      "image": "https://cdn.mos.cms.futurecdn.net/87z9YG7Nh2CnSxpfCSLDR8-1920-80.jpg",
+      "summary": "‘Candid’ shouldn’t look like you’re trying.",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/the-royal-christmas-photo-fail-proves-authentic-cant-be-faked"
+    },
+    {
+      "title": "How to survive (and thrive) in content in 2027",
+      "image": "https://placehold.co/600x400",
+      "summary": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle.\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4"
+    },
+    {
+      "title": "Designing AI Recommendations Users Can Own",
+      "image": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
     }
   ]
 }
