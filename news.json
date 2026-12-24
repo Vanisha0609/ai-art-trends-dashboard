@@ -1,24 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T04:52:57.652Z",
+  "lastUpdated": "2026-12-24T04:58:07.107Z",
   "articles": [
-    {
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
-    },
-    {
-      "title": " 6 benefits of building a website with WordPress ",
-      "image": "https://cdn.mos.cms.futurecdn.net/u8CBDYcUTNKwTVDsZgaGcj-1920-80.jpg",
-      "summary": "From creative freedom to resources and cost, WordPress.org still has some clear advantages.",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/features/6-benefits-of-building-a-website-with-wordpress"
-    },
     {
       "title": "How to get an design approved that still holds two weeks later",
       "image": "https://placehold.co/600x400",
@@ -29,22 +11,31 @@
       "link": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4"
     },
     {
-      "title": " William and Kate's royal Christmas card ‘fail’ proves authentic can’t be faked ",
-      "image": "https://cdn.mos.cms.futurecdn.net/87z9YG7Nh2CnSxpfCSLDR8-1920-80.jpg",
-      "summary": "‘Candid’ shouldn’t look like you’re trying.",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/news/the-royal-christmas-photo-fail-proves-authentic-cant-be-faked"
-    },
-    {
-      "title": "How to survive (and thrive) in content in 2027",
-      "image": "https://placehold.co/600x400",
-      "summary": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle.\nContinue reading on UX Collective »",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
       "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4"
+      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+    },
+    {
+      "title": " 6 things to consider before building a website with AI ",
+      "image": "https://cdn.mos.cms.futurecdn.net/BY9i8DKQ32QxuzegFUNHGb-1920-80.jpg",
+      "summary": "Avoid these common mistakes to make sure using an AI web builder doesn't backfire.",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/features/6-things-to-consider-before-building-a-website-with-ai"
+    },
+    {
+      "title": "The year AI made us rethink what designers actually do",
+      "image": "https://placehold.co/600x400",
+      "summary": "The year AI made us rethink what designers actually do",
+      "category": "AI Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4"
     },
     {
       "title": "Designing AI Recommendations Users Can Own",
@@ -54,6 +45,15 @@
       "style": "Unknown",
       "mood": "Neutral",
       "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
+    },
+    {
+      "title": " Still need a gift? 6 digital presents for film buffs, font nerds and art lovers ",
+      "image": "https://cdn.mos.cms.futurecdn.net/bMhPu2b8FjeFuRsnZCdiY-1920-80.png",
+      "summary": "These digital gifts can all be bought online today!",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/deals/still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-art-lovers"
     }
   ]
 }
