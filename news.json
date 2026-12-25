@@ -1,41 +1,32 @@
 {
-  "lastUpdated": "2026-12-24T04:58:07.107Z",
+  "lastUpdated": "2026-12-25T04:44:45.211Z",
   "articles": [
     {
-      "title": "How to get an design approved that still holds two weeks later",
+      "title": " The Christmas supermoon is the perfect chance to see a weird optical illusion ",
+      "image": "https://cdn.mos.cms.futurecdn.net/JayRGSUdoP8nmAS3voUTZR-1920-80.jpg",
+      "summary": "And NASA has an unusual suggestion for how to view it.",
+      "category": "Design",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://www.creativebloq.com/news/the-christmas-supermoon-is-perfect-chance-to-witness-a-weird-optical-illusion"
+    },
+    {
+      "title": "From glossy buttons to Liquid Glass",
       "image": "https://placehold.co/600x400",
-      "summary": "Continue reading on UX Collective »",
+      "summary": "From glossy buttons to Liquid Glass",
       "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4"
+      "link": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4"
     },
     {
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
-      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-      "category": "UI/UX",
+      "title": " What Santa Claus can teach brands about staying true without standing still ",
+      "image": "https://cdn.mos.cms.futurecdn.net/LZF6SEWnFdZXdDopfRoK26-1920-80.jpg",
+      "summary": "There’s a lot to learn from the many faces of St. Nick.",
+      "category": "Design",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
-    },
-    {
-      "title": " 6 things to consider before building a website with AI ",
-      "image": "https://cdn.mos.cms.futurecdn.net/BY9i8DKQ32QxuzegFUNHGb-1920-80.jpg",
-      "summary": "Avoid these common mistakes to make sure using an AI web builder doesn't backfire.",
-      "category": "UI/UX",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://www.creativebloq.com/features/6-things-to-consider-before-building-a-website-with-ai"
-    },
-    {
-      "title": "The year AI made us rethink what designers actually do",
-      "image": "https://placehold.co/600x400",
-      "summary": "The year AI made us rethink what designers actually do",
-      "category": "AI Design",
-      "style": "Unknown",
-      "mood": "Neutral",
-      "link": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4"
+      "link": "https://www.creativebloq.com/features/what-santa-claus-can-teach-brands-about-staying-true-without-standing-still"
     },
     {
       "title": "Designing AI Recommendations Users Can Own",
@@ -47,13 +38,22 @@
       "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
     },
     {
-      "title": " Still need a gift? 6 digital presents for film buffs, font nerds and art lovers ",
-      "image": "https://cdn.mos.cms.futurecdn.net/bMhPu2b8FjeFuRsnZCdiY-1920-80.png",
-      "summary": "These digital gifts can all be bought online today!",
-      "category": "Design",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+      "category": "UI/UX",
       "style": "Unknown",
       "mood": "Neutral",
-      "link": "https://www.creativebloq.com/deals/still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-art-lovers"
+      "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+    },
+    {
+      "title": "What happens when our tools start thinking with us?",
+      "image": "https://placehold.co/600x400",
+      "summary": "On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become.\nContinue reading on UX Collective »",
+      "category": "UI/UX",
+      "style": "Unknown",
+      "mood": "Neutral",
+      "link": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4"
     }
   ]
 }
